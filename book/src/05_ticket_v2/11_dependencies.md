@@ -5,10 +5,10 @@ The most common way to specify a dependency is by providing its name and version
 
 ```toml
 [dependencies]
-thiserror = "1"
+thiserror = "2"
 ```
 
-This will add `thiserror` as a dependency to your package, with a **minimum** version of `1.0.0`.
+This will add `thiserror` as a dependency to your package, with a **minimum** version of `2.0.0`.
 `thiserror` will be pulled from [crates.io](https://crates.io), Rust's official package registry.
 When you run `cargo build`, `cargo` will go through a few stages:
 

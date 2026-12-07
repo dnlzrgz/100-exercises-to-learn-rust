@@ -1,7 +1,7 @@
 [package]
 name = "intro_02"
 version = "0.1.0"
-edition = "2021"
+edition = "2024"
 
 [lints.rust]
 # We silence dead code warnings for the time being in order to reduce
